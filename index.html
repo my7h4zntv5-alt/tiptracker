@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TipTracker</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0a0a0a;
+      color: #e8e8e8;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 24px;
+    }
+    .card {
+      text-align: center;
+      max-width: 420px;
+    }
+    .icon {
+      width: 120px;
+      height: 120px;
+      border-radius: 26px;
+      background: radial-gradient(ellipse at 35% 30%, #ffe455, #d4a012 60%, #8a6210);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 60px;
+      margin: 0 auto 28px;
+      box-shadow: 0 8px 40px rgba(212,160,18,0.4);
+    }
+    h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+    .sub { color: #888; font-size: 1rem; margin-bottom: 36px; line-height: 1.6; }
+    .badge {
+      display: inline-block;
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      padding: 14px 22px;
+      color: #ccc;
+      font-size: 0.9rem;
+      margin-bottom: 28px;
+    }
+    .badge strong { color: #fff; }
+    .links { display: flex; gap: 20px; justify-content: center; }
+    .links a { color: #4ade80; text-decoration: none; font-size: 0.9rem; }
+    .links a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">💰</div>
+    <h1>TipTracker</h1>
+    <p class="sub">The tip-calculator for restaurant workers.<br/>Track your shifts, tips, and earnings — all on your device.</p>
+    <div class="badge">
+      <strong>Coming soon to the App Store</strong><br/>
+      <span style="font-size:0.8rem;color:#666;">iOS 17+ · iPhone &amp; iPad</span>
+    </div>
+    <div class="links">
+      <a href="/tiptracker/privacy">Privacy Policy</a>
+    </div>
+  </div>
+</body>
+</html>
